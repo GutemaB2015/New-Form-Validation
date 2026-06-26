@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Form Validation</title>
+</head>
+
+<body>
+
+    <div class="container">
+        <i class="fa-brands fa-telegram" id="telegram_icon"></i>
+        <form id="my_form">
+
+            <div class="input_fields">
+                <label for="full_name">Full Name: </label>
+                <div class="input_wrapper">
+                    <input type="text" id="name_input" placeholder="Abebe Shelema">
+                    <span id="name_error"></span>
+                </div>
+            </div>
+
+            <div class="input_fields">
+                <label for="phone_number">Phone: </label>
+                <div class="input_wrapper">
+                    <input type="number" id="phone_input" placeholder="092 250 6729">
+                    <span id="phone_error"></span>
+                </div>
+            </div>
+
+            <div class="input_fields">
+                <label for="email">Email: </label>
+                <div class="input_wrapper">
+                    <input type="email" id="email_input" placeholder="abc@example.com">
+                    <span id="email_error"></span>
+                </div>
+            </div>
+
+            <div class="input_fields">
+                <label for="comment">Comment: </label>
+                <div class="input_wrapper">
+                    <textarea id="comment_input" rows="5" placeholder="Write your comment"></textarea>
+                    <span id="comment_error"></span>
+                </div>
+            </div>
+
+            <button type="submit" id="submitBtn">Submit</button>
+            <span id="submit_error"></span>
+            <span id="successMessage"></span>
+
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

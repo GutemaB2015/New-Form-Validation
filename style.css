@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-image: url(Images/Background_image.avif);
+    background-size: cover;
+    background-position: center;
+
+    height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form{
+    background-image: url(Images/images.jpg);
+    background-size: cover;
+    width: 320px;
+    padding: 18px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+.input_fields{
+    display: grid;
+    grid-template-columns: 90px 1fr;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+.input_fields label{
+    width: 120px;  
+    text-align: left;
+    color: rgba(255, 255, 255, 0.746);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.input_fields input,
+.input_fields textarea{
+    width: 100%;
+    padding: 7px;
+    font-size: 13px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: cornsilk;
+}
+
+.input_fields textarea{
+    resize: none;
+    min-height: 70px;
+}
+
+.input_fields span{
+    grid-column: 2;
+    font-size: 11px;
+    color: red;
+    min-height: 12px;
+}
+
+button{
+    display: block;
+    margin: 10px 150px 0;
+
+    padding: 8px 18px;
+    font-size: 13px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #1b7a43;
+    color: white;
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: #638c74;
+    transform: scale(1.05);
+}
+
+#successMessage{
+    color: green;
+}
+
+#submit_error{
+    color: red;
+}
+
+#telegram_icon{
+    position: relative;
+    font-size: 32px;
+    display: flex;
+    justify-content: center;
+    margin-bottom: -7px;
+}
